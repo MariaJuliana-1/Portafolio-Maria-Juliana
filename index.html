@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portafolio de Maria Juliana</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Hind+Madurai:wght@300;400;500;600;700&family=Lora:ital,wght@0,400..700;1,400..700&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet">
+
+  
+
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+      crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <script src="https://cdn.lordicon.com/ritcuqlt.js"></script>
+  <link rel="stylesheet" href="cursor.css" />
+</head>
+
+<body>
+  <nav class="side-dock floating-nav-dock">
+    <ul class="dock-list">
+      <li>
+        <a href="#home" aria-label="home" class="sidebar-link">
+          <lord-icon src="https://cdn.lordicon.com/szzviyeh.json" trigger="hover"
+            colors="primary:var(--color-sidebar-btn-icon)" style="width:24px;height:24px"></lord-icon>
+        </a>
+      </li>
+      <li>
+        <a href="#about" aria-label="about" class="sidebar-link">
+          <lord-icon src="https://cdn.lordicon.com/umuwriak.json" trigger="hover"
+            colors="primary:var(--color-sidebar-btn-icon)" style="width:24px;height:24px"></lord-icon>
+        </a>
+      </li>
+      <li>
+        <a href="#work" aria-label="work" class="sidebar-link">
+          <lord-icon src="https://cdn.lordicon.com/mqqsmsvs.json" trigger="hover"
+            colors="primary:var(--color-sidebar-btn-icon)" style="width:24px;height:24px"></lord-icon>
+        </a>
+      </li>
+      <li>
+        <a href="#contact" aria-label="contact" class="sidebar-link">
+          <lord-icon src="https://cdn.lordicon.com/fpvaxfly.json" trigger="hover"
+            colors="primary:var(--color-sidebar-btn-icon)" style="width:24px;height:24px"></lord-icon>
+        </a>
+      </li>
+    </ul>
+  </nav>
+
+  <main class="with-dock">
+    <!-- HERO -->
+    <section id="home" class="hero">
+      <video autoplay muted loop class="hero-bg" src="Assets/polvo.mp4"></video>
+
+      <div class="hero-content">
+        <h1 class="hero-title">Hola, soy Maria Juliana</h1>
+        <p class="hero-subtitle">
+          Industrial Designer | UX/UI Designer | Front-End Developer | Web Programming Skills
+        </p>
+      </div>
+    </section>
+
+    <section id="about" class="section-dark">
+      <div class="container-narrow">
+        <h2 class="section-title">Un poco más sobre mí.</h2>
+        <p class="lead">
+          Soy Diseñadora Industrial con especialización en UX/UI y desarrollo web. Mi formación en IA me permite crear
+          soluciones que combinan diseño y tecnología para mejorar experiencias tanto en entornos físicos como
+          digitales.
+        </p>
+
+        <p class="lead mt">
+          Soy creativa, responsable y disfruto del trabajo en equipo. He liderado proyectos optimizando procesos y
+          productos con un enfoque centrado en el usuario.
+        </p>
+
+        <span class="muted mt">Always exploring<span class="animate-dot">.</span><span class="animate-dot">.</span><span
+            class="animate-dot">.</span></span>
+
+        <div class="cta-row">
+          <a href="https://www.linkedin.com/in/maria-juliana/" target="_blank" rel="noopener noreferrer" class="button">
+            <div class="text"><i class="fab fa-linkedin"></i> LinkedIn</div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="work" class="section-work">
+      <div class="work-container">
+        <h2 class="section-title">Work</h2>
+
+        <div class="glass-container">
+          <div class="projects-grid-container">
+            <a href="project-detail.html" class="project-card">
+              <img src="Assets/Encriptador.png" alt="Encriptador" class="project-image" />
+              <div class="project-overlay">
+                <h3 class="project-title">Encriptador</h3>
+              </div>
+            </a>
+
+            <a href="la-fabrica-detail.html" class="project-card">
+              <img src="Assets/LaFabrica_Stickers.png" alt="La Fábrica" class="project-image" />
+              <div class="project-overlay">
+                <h3 class="project-title">La Fábrica</h3>
+              </div>
+            </a>
+
+            <a href="freshi-detail.html" class="project-card">
+              <img src="Assets/Orange.png" alt="Orange App" class="project-image" />
+              <div class="project-overlay">
+                <h3 class="project-title">Freshi</h3>
+              </div>
+            </a>
+
+            <a href="epico-detail.html" class="project-card">
+              <img src="Assets/EPICO.png" alt="Épico (pendiente)" class="project-image" />
+              <div class="project-overlay">
+                <h3 class="project-title">Épico</h3>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section-dark">
+      <div class="container center">
+        <h2 class="section-title">Contáctame</h2>
+        <a href="mailto:mariajulianamorenop@gmail.com" class="contact-link">mariajulianamorenop@gmail.com</a>
+      </div>
+    </section>
+  </main>
+  <div id="custom-cursor" aria-hidden="true"></div>
+
+
+  <button id="back-to-top" class="btt" aria-label="Volver arriba">
+    <lord-icon src="https://cdn.lordicon.com/jqisugjj.json" trigger="hover"
+      colors="primary:var(--color-back-to-top-icon)" style="width:24px;height:24px"></lord-icon>
+  </button>
+
+  <div id="footer-placeholder"></div>
+
+  <script src="script.js" defer></script>
+</body>
+
+</html>

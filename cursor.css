@@ -1,0 +1,31 @@
+/* Solo ocultamos el cursor del sistema en desktop con hover real */
+@media (hover: hover) and (pointer: fine) {
+  html, body { cursor: none !important; }
+  a, button, input, textarea, [role='button'], .clickable, .project-card, #theme-toggle {
+    cursor: none !important;
+  }
+}
+
+/* Cursor custom */
+#custom-cursor{
+  position:fixed; top:0; left:0;
+  width:18px; height:18px;
+  background-color:rgb(255,123,0);
+  border-radius:50%;
+  pointer-events:none;
+  transform:translate(-50%,-50%);
+  transition:width .2s,height .2s,background-color .2s,opacity .15s;
+  z-index:9999; opacity:0; will-change:transform;
+}
+#custom-cursor.expanded{ width:36px; height:36px; background-color:rgba(255,123,0,.2); }
+
+/* En táctiles mostramos el cursor del sistema y ocultamos el custom */
+@media (hover: none), (pointer: coarse){
+  html, body { cursor:auto !important; }
+  #custom-cursor{ display:none !important; }
+}
+
+/* Respeta reduce motion */
+@media (prefers-reduced-motion: reduce){
+  #custom-cursor{ transition:none; }
+}
